@@ -69,6 +69,12 @@ Sports scouting tool with RAG, over NBA and Premier League statistics. Natural-l
 
 Pediatric wrist fracture detection on radiographs (GRAZPEDWRI-DX, 20,327 images from 6,091 children), evaluated the way a clinician uses it: one decision per exam, a split by patient and thresholds fixed on validation. Exam-level AUC of 0.990 and 97.9% sensitivity at 90% specificity, with bootstrap confidence intervals over patients, an analysis of missed fractures by age and AO type, and a leakage study across patient, exam and image splits. Served by a FastAPI + ONNX Runtime API packaged with Docker.
 
+### 🛡️ [face-restoration-identity](https://github.com/yanis-ghazi/face-restoration-identity)
+
+> Python · PyTorch · CodeFormer · GFPGAN · RestoreFormer++ · FaceNet · ArcFace
+
+Does generative face restoration preserve identity? LFW faces degraded with blur, downscaling, JPEG, noise and a simulated CCTV chain, restored with CodeFormer (5 fidelity weights), GFPGAN and RestoreFormer++, then verified against a clean reference photo (TAR@FAR=1e-3 on 1,200 official pairs). FaceNet suggests restoration helps on strong degradations (0.27 → 0.47 at CCTV level 2), but ArcFace shows it never improves recognition, and on 32 px faces the restorers produce a convincing face of someone else (TAR 0.17 → 0.06). Also run with the face detected and aligned on the degraded frame, as on real footage.
+
 ### 🧑 [biometrie-faciale](https://github.com/yanis-ghazi/biometrie-faciale)
 
 > Python · Scikit-learn · PyTorch · facenet-pytorch

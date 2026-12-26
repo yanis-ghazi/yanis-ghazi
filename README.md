@@ -45,6 +45,12 @@ Currently looking for a **6-month end-of-studies internship in machine learning 
 
 ## 🔭 Featured Projects
 
+### 🎥 [ltx-occlusion](https://github.com/yanis-ghazi/ltx-occlusion)
+
+> Python · PyTorch · Diffusers · LTX-Video · Ultralytics YOLO · ByteTrack
+
+Can a video generation model, used as a scene predictor, tell where pedestrians are while a fixed camera is masked for 2 seconds? On the static-camera scenes of MOT17 (13 windows, 319 pedestrians), LTX-Video conditioned on the 2 visible seconds is compared with a frozen last frame and ByteTrack + Kalman extrapolation, using the same detector and Hungarian matching against ground truth, plus a ceiling from the detector on the real video and a VAE-only ceiling. Overall the three methods tie (52%, 50% and 48% of pedestrians found after 2 s, within seed-to-seed variation); LTX-Video leads on walking pedestrians (51% against 44% for Kalman and 26% for the frozen frame) but loses static ones, partly through its autoencoder alone. Thresholds fixed on held-out windows, an automated test that the model never sees the hidden frames, and the limits stated in the README.
+
 ### 🎯 [fred-box-propagation](https://github.com/yanis-ghazi/fred-box-propagation)
 
 > Python · PyTorch · SAM 2.1 · DVC · pytest

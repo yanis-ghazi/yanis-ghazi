@@ -69,6 +69,12 @@ Sports scouting tool with RAG, over NBA and Premier League statistics. Natural-l
 
 Pediatric wrist fracture detection on radiographs (GRAZPEDWRI-DX, 20,327 images from 6,091 children), evaluated the way a clinician uses it: one decision per exam, a split by patient and thresholds fixed on validation. Exam-level AUC of 0.990 and 97.9% sensitivity at 90% specificity, with bootstrap confidence intervals over patients, an analysis of missed fractures by age and AO type, and a leakage study across patient, exam and image splits. Served by a FastAPI + ONNX Runtime API packaged with Docker.
 
+### 🧠 [irm-dicom-bids](https://github.com/yanis-ghazi/irm-dicom-bids)
+
+> Python · PyTorch · SimpleITK · Qwen2.5-7B · Pydantic · dcm2niix · BIDS
+
+Multi-vendor brain MRI from raw DICOM to BIDS, on the Vestibular Schwannoma MC-RC collection from Imaging Data Commons (487 series, 160 patients, 4 scanner vendors). T1/T2 contrast is recognised by DICOM header rules, an open LLM with JSON output validated by Pydantic, and a 3D CNN, evaluated on unseen vendors with every patient of the test vendor removed from training. A geometry-only control (balanced accuracy 0.95) shows that volume shape alone gives away most of the class; a CNN on a fixed central block with no geometry cue still beats it (0.956 against 0.839 on unseen Siemens). All 487 series are exported to BIDS with dcm2niix (160 subjects, 427 sessions, no conversion error).
+
 ### 🛡️ [face-restoration-identity](https://github.com/yanis-ghazi/face-restoration-identity)
 
 > Python · PyTorch · CodeFormer · GFPGAN · RestoreFormer++ · FaceNet · ArcFace
